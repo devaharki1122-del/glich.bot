@@ -1,0 +1,2 @@
+# glich.bot
+Im kurdish
